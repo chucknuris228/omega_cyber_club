@@ -36,7 +36,7 @@ body{background:var(--bg);color:var(--ink);font:400 15px/1.5 Mono,monospace;min-
 .k{font:600 12px Pix;letter-spacing:.2em;color:var(--g)}
 .about{display:grid;grid-template-columns:170px 1fr;gap:16px}
 .ab-img{width:100%;height:100%;max-height:280px;object-fit:cover;border:1px solid var(--line)}
-.about h2{font:400 clamp(26px,3.4vw,38px)/1.02 Russo;margin:8px 0 10px;color:#fff;text-shadow:0 0 16px rgba(52,255,122,.35)}
+.about h2{font:900 clamp(26px,3.4vw,38px)/1.02 Russo;margin:8px 0 10px;color:#fff;text-shadow:0 0 16px rgba(52,255,122,.35)}
 .about p{color:#c5e8d0}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
 .chips li{font:400 12px Pix;border:1px solid var(--g);color:var(--g);padding:3px 8px}
@@ -46,7 +46,7 @@ body{background:var(--bg);color:var(--ink);font:400 15px/1.5 Mono,monospace;min-
 .btn.ghost{background:transparent;color:var(--g);border:1px solid var(--g);box-shadow:none}
 .btn.wide{width:100%;margin-top:6px;padding:12px}
 .mono{font:400 12px Mono;color:#7fc795}
-.setup h3{font:400 22px/1.15 Russo;margin:6px 0 12px}
+.setup h3{font:900 22px/1.15 Russo;margin:6px 0 12px}
 .spec{list-style:none;border-top:1px dashed var(--line)}
 .spec li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
 .spec em{font-style:normal;color:#9fcbb0}.spec b{font:600 14px Pix;color:#fff;text-align:right}
@@ -71,7 +71,7 @@ body{background:var(--bg);color:var(--ink);font:400 15px/1.5 Mono,monospace;min-
 input{width:100%;background:#03100a;border:1px solid var(--line);color:#fff;font:400 15px Mono;padding:9px 10px;color-scheme:dark}
 input:focus{outline:1px solid var(--g)}
 .map img{border:1px solid var(--line);max-height:230px;width:100%;object-fit:cover;object-position:50% 30%}
-.addr{font:400 22px Russo;margin:10px 0 2px}
+.addr{font:900 22px Russo;margin:10px 0 2px}
 /* taskbar */
 .task{position:fixed;left:0;right:0;bottom:0;height:46px;z-index:30;display:flex;align-items:center;gap:8px;padding:0 8px;background:linear-gradient(#123a22,#0a2214);border-top:1px solid #2f7a4a}
 .start{display:flex;align-items:center;gap:6px;background:var(--g);color:#032010;border:0;padding:6px 12px;font:600 15px Pix;box-shadow:2px 2px 0 #062a14}
