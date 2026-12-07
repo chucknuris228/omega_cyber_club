@@ -7,7 +7,7 @@ window.ambient=function(A,out){
 function click(){S.tone(1800,.03,"square",.05);S.noise(.03,"highpass",3000,.06)}
 function chime(){[523,659,784,1047].forEach(function(f,i){S.tone(f,.9,"triangle",.09,i*.11)})}
 /* boot */
-var lines=["OMEGA BIOS v5.5  (c) OMEGA CYBER CLUB","CPU ........ OK   GPU ........ OK","RAM ........ 32768 MB OK","Клавиатура: Aula F7 ........ OK","Мышь: Mchose A7 V2 Ultra+ .. OK","Наушники: Mchose V9 Ultra+ . OK","PlayStation 5 ............... OK","Ақ-Қайнар 55, 3 этаж ........ FOUND","Загрузка OMEGA OS ..."],bi=0,boot=$("#boot"),done=false;
+var lines=["OMEGA BIOS v5.5  (c) OMEGA CYBER CLUB","CPU ........ OK   GPU ........ OK","Клавиатура: Aula F7 ........ OK","Мышь: Mchose A7 V2 Ultra+ .. OK","Наушники: Mchose V9 Ultra+ . OK","PlayStation 5 ............... OK","Ақ-Қайнар 55, 3 этаж ........ FOUND","Загрузка OMEGA OS ..."],bi=0,boot=$("#boot"),done=false;
 var bt=setInterval(function(){if(bi<lines.length){$("#bios").textContent+=lines[bi++]+"\n";click()}else clearInterval(bt)},170);
 var p=0,msgs=["Загрузка драйверов победы…","Прогреваем видеокарты…","Ищем тиммейтов…","Админ отошёл — загружаем сами…","Готово. Твоя игра, твои правила."];
 var pb=setInterval(function(){p+=Math.random()*9+3;if(p>=100){p=100;clearInterval(pb);setTimeout(enter,500)}$("#bootbar").style.width=p+"%";$("#boots").textContent=msgs[Math.min(4,Math.floor(p/22))]},140);
